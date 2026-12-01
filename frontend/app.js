@@ -204,7 +204,7 @@ function schedule() {
   return heading('Jadwal belajar', 'Susun sesi belajar dan kaitkan dengan tugas.', 'new-session', 'Tambah sesi') + (
     grouped.size ? Array.from(grouped, ([date, sessions]) => `
       <section class="panel schedule-group"><h2>${h(dateLabel(date, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }))}</h2>
-      ${sessions.map(session => `<div class="schedule-row"><time>${h(session.start)}–${h(session.end)}</time><div><strong>${h(session.title)}</strong>
+      ${sessions.map(session => `<div class="schedule-row"><time>${h(session.start)} - ${h(session.end)}</time><div><strong>${h(session.title)}</strong>
         ${session.taskId ? '<small>' + h(data.tasks.find(task => task.id === session.taskId)?.title) + '</small>' : ''}</div>
         ${button('Edit', 'edit-session', session.id, 'link')}</div>`).join('')}</section>`).join('') :
       `<section class="panel">${empty('Belum ada sesi belajar.')}</section>`);

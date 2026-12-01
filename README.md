@@ -1,4 +1,4 @@
-# StudyTrack — Tugas 11, Nomor 2
+# StudyTrack (Tugas 11 Nomor 2)
 
 StudyTrack adalah aplikasi untuk mengelola tugas kuliah dan jadwal belajar. Frontend mengikuti wireframe StudyTrack pada lembar tugas, dengan latar putih hangat, tombol merah bata, dan navigasi Ringkasan, Tugas, Mata kuliah & kategori, serta Jadwal belajar.
 

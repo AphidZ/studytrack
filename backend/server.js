@@ -167,7 +167,7 @@ async function route(req, res) {
     const data = await readBody(req);
     const email = field(data.email, 'Email', 254).toLowerCase();
     validate(/^\S+@[^\s@]+\.[^\s@]+$/.test(email), 'Email tidak valid.');
-    validate(typeof data.password === 'string' && data.password.length >= 8 && data.password.length <= 128, 'Kata sandi harus 8–128 karakter.');
+    validate(typeof data.password === 'string' && data.password.length >= 8 && data.password.length <= 128, 'Kata sandi harus berisi 8 sampai 128 karakter.');
     if (path === '/api/register') {
       const name = field(data.name, 'Nama', 80);
       validate(!store.read().users.some(user => user.email === email), 'Email sudah terdaftar.', 409);
